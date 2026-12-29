@@ -11,7 +11,7 @@ Welcome to Spotify Clone, a web application built using HTML, CSS, and JavaScrip
 - [License](#license)
 
 ## Demo
-[Link to live demo](https://harshitverma-1701.github.io/spotify-clone/)
+[Link to live demo](https://kakasays.github.io/spotify-clone/)
 
 ## Screenshots
 <img width="669" alt="image" src="https://user-images.githubusercontent.com/129729291/230731311-4b32fdf8-e8f7-4dff-9f93-4139afcc8f38.png">
